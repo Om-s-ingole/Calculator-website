@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CreoleteCalculator</title>
+
+    <link rel="stylesheet" href="./index_files/style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="bg-circle circle1"></div>
+    <div class="bg-circle circle2"></div>
+    <div class="bg-circle circle3"></div>
+
+    <div class="calculator">
+
+        <h2 class="logo">CREOLETE <span>CALCULATOR</span></h2>
+
+        <input type="text" id="display" placeholder="0" readonly>
+
+        <div class="buttons">
+            <div>
+                <button>AC</button>
+                <button>Del</button>
+                <button>%</button>
+                <button>/</button>
+            </div>
+
+            <div>
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button>*</button>
+            </div>
+
+            <div>
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button>+</button>
+            </div>
+
+            <div>
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button>-</button>
+            </div>
+
+            <div>
+                <button>.</button>
+                <button>00</button>
+                <button>0</button>
+                <button>=</button>
+            </div>
+        </div>
+
+        <div class="history">
+            <div class="history-heading">
+                <h3>Calculation History</h3>
+                <button id="clearHistory">Clear</button>
+            </div>
+
+            <ul id="historyList">
+                <li class="empty">No history yet</li>
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
